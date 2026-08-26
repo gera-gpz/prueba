@@ -1,5 +1,11 @@
-Html
-Css
+Lenguajes:
+HTML
+CSS
 Javascript
+
+Supersets
 Typescript
+
+Frameworks
 Angular
+React
